@@ -360,6 +360,7 @@
           <li xml:lang="sr-ijekavianlatin">Dodat režim vježbanja sa najviše 20 kartica, počev od onih sa greškama i još neviđenih.</li>
           <li xml:lang="tr">En çok 20 kart içeren bir pratik kipi eklendi. Bu kip, yanlışlar ve görülmeyen kartlara öncelik verir.</li>
           <li xml:lang="uk">Додано режим вправляння з понад 20 картками, починаючи з помилок та непереглянутих карток.</li>
+          <li xml:lang="zh-TW">新增一個從之前答錯與沒看過的卡開始練習最多 20 張卡的練習模式。</li>
         </ul>
       </description>
     </release>
