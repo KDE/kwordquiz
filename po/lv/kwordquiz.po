@@ -5,21 +5,22 @@
 # Einars Sprugis <einars8@gmail.com>, 2009, 2011.
 # Maris Nartiss <maris.kde@gmail.com>, 2009.
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kwordquiz\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-06 00:45+0000\n"
-"PO-Revision-Date: 2026-11-23 09:42+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -71,7 +72,7 @@ msgstr ""
 #: main.cpp:90
 #, kde-format
 msgid "(c) 2003-2010, Peter Hedlund"
-msgstr "(c) 2003—2010, Peter Hedlund"
+msgstr "(c) 2003–2010, Peter Hedlund"
 
 #: main.cpp:94
 #, kde-format
@@ -94,7 +95,7 @@ msgstr "Carl Schwan"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Port to QML"
-msgstr "Ports uz QML"
+msgstr "Portēšana uz QML"
 
 #: main.cpp:96
 #, kde-format
@@ -126,7 +127,7 @@ msgid ""
 msgstr ""
 "Sākuma sesijas tips: \n"
 "„flash“ — vārdu kartīte, \n"
-"„mc“ — vairākas izvēles, \n"
+"„mc“ — atbilžu varianti, \n"
 "„qa“ — jautājums un atbilde"
 
 #: main.cpp:113
@@ -262,7 +263,7 @@ msgstr "Noņemt skaņu"
 #, kde-format
 msgctxt "@action:button"
 msgid "Link Sound"
-msgstr "Sasaistīt skaņu"
+msgstr "Saistīt skaņu"
 
 #: qml/DeckEditorPage.qml:160
 #, kde-format
@@ -398,7 +399,7 @@ msgstr "Iestatījumi"
 #: qml/SettingsPage.qml:22
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: qml/SettingsPage.qml:28
 #, kde-format
@@ -413,12 +414,12 @@ msgstr "Vārdu kartītes"
 #: qml/SettingsPage.qml:46
 #, kde-format
 msgid "Automatically flip flashcard"
-msgstr "Automātiski apmest vārdu kartīti"
+msgstr "Automātiski apgriezt vārdu kartīti"
 
 #: qml/SettingsPage.qml:56
 #, kde-format
 msgid "Time delay for flipping the flashcard"
-msgstr "Aizture vārdu kartītes apmešanai"
+msgstr "Aizture vārdu kartītes apgriešanai"
 
 #: qml/SettingsPage.qml:69
 #, kde-format
@@ -443,7 +444,7 @@ msgstr "Padoma lietošanu skaitīt kā kļūdu"
 #: qml/SettingsPage.qml:102
 #, kde-format
 msgid "Compare answers in a case sensitive way"
-msgstr "Reģistrjutīgas atbildes"
+msgstr "Salīdzināt atbildes reģistrjutīgi"
 
 #: qml/SettingsPage.qml:118
 #, kde-format
@@ -459,7 +460,7 @@ msgstr "Par KDE"
 #, kde-format
 msgctxt "@title:window"
 msgid "Welcome"
-msgstr "Laipni lūgti"
+msgstr "Laipni lūdzam"
 
 #: qml/WelcomePage.qml:45
 #, kde-format
@@ -489,7 +490,7 @@ msgstr "XDXF dokumenti (*.xdxf)"
 #: qml/WelcomePage.qml:63
 #, kde-format
 msgid "Welcome to WordQuiz"
-msgstr "Laipni lūgti „WordQuiz“!"
+msgstr "Laipni lūdzam „WordQuiz“!"
 
 #: qml/WelcomePage.qml:75
 #, kde-format
@@ -560,7 +561,6 @@ msgid "Remove"
 msgstr "Noņemt"
 
 #, fuzzy
-#~| msgid "Multiple Choice"
 #~ msgctxt "@option:check Mode selector"
 #~ msgid "Multiple Choice"
 #~ msgstr "Vairākas iespējas"
@@ -619,7 +619,6 @@ msgstr "Noņemt"
 #~ msgstr "&Nosaukums:"
 
 #, fuzzy
-#~| msgid "&Keyboard Layout:"
 #~ msgid "&Keyboard layout:"
 #~ msgstr "Tastatūras iz&kārtojums:"
 
@@ -663,7 +662,6 @@ msgstr "Noņemt"
 #~ msgstr "Ievadiet labās kolonnas platumu (pikseļos)"
 
 #, fuzzy
-#~| msgid "Column Settings"
 #~ msgctxt "@title:window"
 #~ msgid "Column Settings"
 #~ msgstr "Kolonnu iestatījumi"
@@ -673,15 +671,11 @@ msgstr "Noņemt"
 #~ msgstr "Izvēlieties rakstzīmi"
 
 #, fuzzy
-#~| msgctxt "@action:button select"
-#~| msgid "&Select"
 #~ msgctxt "@action:button"
 #~ msgid "&Select"
 #~ msgstr "&Izvēlēties"
 
 #, fuzzy
-#~| msgctxt "@info:tooltip select this character"
-#~| msgid "Select this character"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Select this character"
 #~ msgstr "Izvēlēties šo rakstzīmi"
@@ -693,7 +687,6 @@ msgstr "Noņemt"
 #~ msgstr "Tastatūras izkārtojumi"
 
 #, fuzzy
-#~| msgid "Show Se&arch"
 #~ msgid "Search"
 #~ msgstr "Rādīt meklēšanas &aili"
 
@@ -930,7 +923,6 @@ msgstr "Noņemt"
 #~ msgstr "Atver failu..."
 
 #, fuzzy
-#~| msgid "Opening file..."
 #~ msgid "Open File"
 #~ msgstr "Atver failu..."
 
@@ -961,7 +953,6 @@ msgstr "Noņemt"
 #~ msgstr "Saglabā failu ar jaunu nosaukumu..."
 
 #, fuzzy
-#~| msgid "*.html|HTML Document"
 #~ msgid "HTML Document"
 #~ msgstr "*.html|HTML dokuments"
 
@@ -1054,7 +1045,6 @@ msgstr "Noņemt"
 #~ msgstr "&4 %1 -> %2 nejauši"
 
 #, fuzzy
-#~| msgid "&3 %1 -> %2 Randomly"
 #~ msgid "&5 %1 <-> %2 Randomly"
 #~ msgstr "&3 %1 -> %2 nejauši"
 
@@ -1226,7 +1216,6 @@ msgstr "Noņemt"
 #~ msgstr "Speciālās rakstzīmes"
 
 #, fuzzy
-#~| msgid "Clear Contents"
 #~ msgctxt "@title:window"
 #~ msgid "Clear Contents"
 #~ msgstr "Notīrīt saturu"
@@ -1309,7 +1298,6 @@ msgstr "Noņemt"
 #~ msgstr "Radās kļūda ar 'aizpildīt-tukšumus' iekavām"
 
 #, fuzzy
-#~| msgid "*|All Files"
 #~ msgid "All Files (*)"
 #~ msgstr "*|Visi Faili"
 
@@ -1787,7 +1775,6 @@ msgstr "Noņemt"
 #~ "aptaujai ir nepieciešams vismaz viens ieraksts.</html>"
 
 #, fuzzy
-#~| msgid "Vocabulary Options"
 #~ msgctxt "@title:window"
 #~ msgid "Vocabulary Options"
 #~ msgstr "Vārdnīcas opcijas"
